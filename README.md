@@ -1,3 +1,6 @@
+[![CI](https://github.com/GauJosh/platform-bootstrap/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/GauJosh/platform-bootstrap/actions/workflows/ci.yml) ![Language](https://img.shields.io/badge/language-Python-blue?logo=python&logoColor=white)
+
+
 # platform-bootstrap
 
 A privacy-safe, generic bootstrapper for GitHub repositories.
